@@ -6,7 +6,7 @@
 // TENANT-PROMO-1: the ledger's own social queue, built by the shared promoqueue module and drained by the core publisher.
 import { promoQueue } from "../vendor/ultrastable/promoqueue.js";
 
-export const SITE = "https://replication-ledger.ultrastable.org";
+export const SITE = "https://replication-ledger.ultrastable.app";
 export const HOOK = "The Replication Ledger runs on Ultrastable.";
 export const START = "2026-11-27", EVERY_DAYS = 2;
 
