@@ -24,7 +24,9 @@ export const SPEC = {
     { id: "citations", text: "Every citation is checked against the publisher's record, and the ones that fail are listed.", page: "/changes", api: "/api/citations" },
     { id: "graph", text: "Findings, papers and authors are kept as a graph that is rebuilt after every search.", page: "/graph", api: "/api/graph" },
   ],
-  internal: [],
+  internal: [
+    { path: "/api/outcomes", why: "COVERAGE-1: machine feed of this app's goal metrics for the platform's managers; each value is also shown on the home page or its own endpoint" },
+  ],
 };
 
 // One post per finding, fields in turn. The post never states the verdict: it asks the reader to guess, and the page shows the record.

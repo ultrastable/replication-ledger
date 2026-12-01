@@ -46,6 +46,13 @@ export function route(url, ledger = seed, live = { checks: {}, beats: [], change
       loop: { beats: live.beats.length, last_beat_minutes: fr.last_beat_minutes, fresh: fr.ok },
       openalex_mirror: { generated_at: openalexMirror.generated_at || null, findings: Object.keys(openalexMirror.findings || {}).length, discovered: (openalexMirror.discovered || []).length } });
   }
+  if (p === "/api/outcomes") {  // COVERAGE-1: the goals the platform's managers read, computed per request
+    const fr = freshness(ledger, live);
+    return json({ ok: true, metrics: [
+      { id: "findings", value: ledger.findings.length, direction: "up", unit: "findings" },
+      { id: "attempts", value: all.reduce((n, f) => n + f.standing.attempts, 0), direction: "up", unit: "replication attempts" },
+      { id: "last_beat_minutes", value: Number(fr.last_beat_minutes) || 0, direction: "down", unit: "minutes" }] });
+  }
   if (p === "/api/freshness") { const fr = freshness(ledger, live); return json(fr, fr.ok ? 200 : 503); }
   if (p === "/api/beats") return json({ beats: live.beats.map(b => ({ ...b, errors: JSON.parse(b.errors || "[]") })) });
   if (p === "/api/citations") { const c = citations(live); return json(c, c.ok ? 200 : 503); }
