@@ -6,10 +6,10 @@ Every week the beat searches OpenAlex and Crossref for new replications, reanaly
 
 ## Live
 
-- [Replication Ledger](https://replication-ledger.ultrastable.org/): the running system
-- [Health report](https://replication-ledger.ultrastable.org/health): the result of its last tick
-- [Statements](https://replication-ledger.ultrastable.org/claims.json): what it states, and the endpoint behind each statement
-- [llms.txt](https://replication-ledger.ultrastable.org/llms.txt): the index the running system serves, with every route it answers
+- [Replication Ledger](https://replication-ledger.ultrastable.app/): the running system
+- [Health report](https://replication-ledger.ultrastable.app/health): the result of its last tick
+- [Statements](https://replication-ledger.ultrastable.app/claims.json): what it states, and the endpoint behind each statement
+- [llms.txt](https://replication-ledger.ultrastable.app/llms.txt): the index the running system serves, with every route it answers
 
 ## Start here
 

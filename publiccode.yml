@@ -2,7 +2,7 @@
 publiccodeYmlVersion: "0"
 name: "Replication Ledger"
 url: "https://github.com/ultrastable/replication-ledger"
-landingURL: "https://replication-ledger.ultrastable.org"
+landingURL: "https://replication-ledger.ultrastable.app"
 platforms:
   - web
 developmentStatus: stable
@@ -25,5 +25,5 @@ description:
     features:
       - "Every week the beat searches OpenAlex and Crossref for new replications, reanalyses and retractions of each finding, files candidates under a verbatim-quote guard, recomputes every standing and logs each move with the paper that moved it, with no person in the middle"
       - "Runs as Cloudflare Worker ultrastable-replication-ledger, deployed from this repository's main by the Ultrastable platform"
-      - "Reports its health at https://replication-ledger.ultrastable.org/health"
-      - "Lists what it states, and the endpoint behind each statement, at https://replication-ledger.ultrastable.org/claims.json"
+      - "Reports its health at https://replication-ledger.ultrastable.app/health"
+      - "Lists what it states, and the endpoint behind each statement, at https://replication-ledger.ultrastable.app/claims.json"

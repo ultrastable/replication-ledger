@@ -4,7 +4,7 @@
  "name": "Replication Ledger",
  "description": "Replication Ledger: which landmark findings held up and which failed, across many fields, updated as replications publish.",
  "codeRepository": "https://github.com/ultrastable/replication-ledger",
- "url": "https://replication-ledger.ultrastable.org",
+ "url": "https://replication-ledger.ultrastable.app",
  "license": "https://github.com/ultrastable/replication-ledger/blob/main/LICENSE",
  "author": [
   {
